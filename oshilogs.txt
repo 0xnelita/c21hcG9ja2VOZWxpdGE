@@ -12,47 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nelita =====
-[1]Nelita      |05:05:34 | 04-12-2026| login OK @nelitamaharani | score=4020 rank=1560
-[1]Nelita      |05:05:34 | 04-12-2026| serverTime=2026-12-04T05:05:34.000Z local=2026-12-04T05:05:34.160Z
+[1]Nelita      |13:10:27 | 05-12-2026| login OK @nelitamaharani | score=4100 rank=1494
+[1]Nelita      |13:10:27 | 05-12-2026| serverTime=2026-12-05T13:10:27.000Z local=2026-12-05T13:10:27.706Z
 --> [1]Nelita menjalankan: Claim Daily
-[1]Nelita      |05:05:35 | 04-12-2026| daily: OK +10 poin score=4030
---> [1]Nelita menjalankan: Auto All Tasks (7 pending)
-[1]Nelita      |05:05:37 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128716766813895423
-[1]Nelita      |05:05:37 | 04-12-2026| delay 10s...
-[1]Nelita      |05:05:48 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128716927706767463
-[1]Nelita      |05:05:48 | 04-12-2026| delay 10s...
-[1]Nelita      |05:06:00 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128716972173686690
-[1]Nelita      |05:06:00 | 04-12-2026| delay 10s...
-[1]Nelita      |05:06:11 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128717045333578760
-[1]Nelita      |05:06:11 | 04-12-2026| delay 10s...
-[1]Nelita      |05:06:23 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128717072972250031
-[1]Nelita      |05:06:23 | 04-12-2026| delay 10s...
-[1]Nelita      |05:06:35 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128717176892513202
-[1]Nelita      |05:06:35 | 04-12-2026| delay 10s...
-[1]Nelita      |05:06:46 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/nelitamaharani/status/2128717188528775554
-[1]Nelita      |05:06:46 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nelita      |05:06:47 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/nelitamaharani/status/2128717270705948596
+[1]Nelita      |13:10:28 | 05-12-2026| daily: OK +10 poin score=4110
+--> [1]Nelita menjalankan: Auto All Tasks (9 pending)
+[1]Nelita      |13:10:30 | 05-12-2026| [1/9] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201358982506617
+[1]Nelita      |13:10:30 | 05-12-2026| delay 10s...
+[1]Nelita      |13:10:41 | 05-12-2026| [2/9] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201503975522558
+[1]Nelita      |13:10:41 | 05-12-2026| delay 10s...
+[1]Nelita      |13:10:53 | 05-12-2026| [3/9] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201500672547165
+[1]Nelita      |13:10:53 | 05-12-2026| delay 10s...
+[1]Nelita      |13:11:04 | 05-12-2026| [4/9] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201443918518943
+[1]Nelita      |13:11:04 | 05-12-2026| delay 10s...
+[1]Nelita      |13:11:16 | 05-12-2026| [5/9] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201404429639285
+[1]Nelita      |13:11:16 | 05-12-2026| delay 10s...
+[1]Nelita      |13:11:27 | 05-12-2026| [6/9] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201523056757405
+[1]Nelita      |13:11:27 | 05-12-2026| delay 10s...
+[1]Nelita      |13:11:38 | 05-12-2026| [7/9] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201520323466944
+[1]Nelita      |13:11:38 | 05-12-2026| delay 10s...
+[1]Nelita      |13:11:49 | 05-12-2026| [8/9] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201462849066727
+[1]Nelita      |13:11:49 | 05-12-2026| delay 10s...
+[1]Nelita      |13:12:01 | 05-12-2026| [9/9] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/nelitamaharani/status/2129201635211080897
+[1]Nelita      |13:12:01 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nelita      |13:12:02 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/nelitamaharani/status/2129201624189465051
 --> [1]Nelita menjalankan: Watch Anime
-[1]Nelita      |05:06:48 | 04-12-2026| watch: semua video sudah completed
+[1]Nelita      |13:12:02 | 05-12-2026| watch: semua video sudah completed
 --> [1]Nelita menjalankan: Read Article
-[1]Nelita      |05:06:49 | 04-12-2026| news: 37/38 artikel selesai dibaca
-[1]Nelita      |05:06:49 | 04-12-2026| mint eligibility: {"userId":"1772764408701456384","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nelitamaharani","status":"submitted","revision":"9f3a6af0-061e-48c7-bec7-377f21e
-[1]Nelita      |05:06:55 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
+[1]Nelita      |13:12:04 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Nelita      |13:12:04 | 05-12-2026| mint eligibility: {"userId":"1772764408701456384","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nelitamaharani","status":"submitted","revision":"9f3a6af0-061e-48c7-bec7-377f21e
+[1]Nelita      |13:12:04 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Nelita menjalankan: Quiz Anime
 --> [1]Nelita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nelita      |05:06:59 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nelita      |05:06:59 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Nelita      |05:06:59 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nelita      |05:06:59 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nelita      |13:12:05 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nelita      |13:12:06 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Nelita      |13:12:06 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nelita      |13:12:06 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nelita menjalankan: Claim Missions
-[1]Nelita      |05:06:59 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Nelita      |05:06:59 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nelita      |05:06:59 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nelita      |13:12:06 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Nelita      |13:12:06 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nelita      |13:12:06 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nelita menjalankan: Check Eligibility
 
 --- eligibility [1]Nelita ---
-  @nelitamaharani | score=4020 rank=1560
-  tasks    [############--------] 11/18
+  @nelitamaharani | score=4100 rank=1494
+  tasks    [#######-------------] 5/14
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -63,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nelita menjalankan: Read Manga
-[1]Nelita      |05:07:02 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Nelita      |13:12:08 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nelita menjalankan: Get Gift
-[1]Nelita      |05:07:04 | 04-12-2026| gift: 3/12 belum diterima
-[1]Nelita      |05:07:04 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nelita      |05:07:07 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nelita      |05:07:09 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nelita      |13:12:09 | 05-12-2026| gift: 3/12 belum diterima
+[1]Nelita      |13:12:10 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nelita      |13:12:12 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nelita      |13:12:15 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nelita menjalankan: Setup Profile
-[1]Nelita      |05:07:12 | 04-12-2026| profile: bio="https://x.com/nelitamaharani" fav=yuki rewardAt=1791690754
-[1]Nelita      |05:07:12 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Nelita      |13:12:17 | 05-12-2026| profile: bio="https://x.com/nelitamaharani" fav=yuki rewardAt=1791690754
+[1]Nelita      |13:12:17 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nelita menjalankan: Bind Wallet
-[1]Nelita      |05:07:12 | 04-12-2026| wallet: sudah terikat 7CQ18Yuqdr... (solana)
+[1]Nelita      |13:12:18 | 05-12-2026| wallet: sudah terikat 7CQ18Yuqdr... (solana)
 
 == RINGKASAN ==
-- Nelita: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nelita: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
